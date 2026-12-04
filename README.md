@@ -4,17 +4,6 @@
 
 ### C++ Backend Developer · Gateway Integrations · Secure Communication
 
-<p>
-  <a href="mailto:bharathbijjam188@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://www.linkedin.com/in/bharath-bijjam">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/bharath-bijjam">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
 
 <img src="https://komarev.com/ghpvc/?username=bharath-bijjam&label=PROFILE%20VIEWS&color=0e75b6&style=flat" alt="Profile views">
 <img src="https://img.shields.io/badge/Experience-2.7%20Years-7C3AED?style=flat" alt="2.7 years of experience">
@@ -141,7 +130,7 @@ Working with both the POSIX threading model and the C++ standard threading libra
 ## 🤝 Let's Connect
 
 <p>
-  <a href="https://www.linkedin.com/in/bharath-bijjam">
+  <a href="https://www.linkedin.com/in/bharath-bijjam/">
     <img src="https://img.shields.io/badge/LinkedIn-Bharath%20Bijjam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile">
   </a>
   <a href="mailto:bharathbijjam188@gmail.com">
@@ -153,10 +142,8 @@ Working with both the POSIX threading model and the C++ standard threading libra
 
 <div align="center">
 
-### 💡 Code. Build. Learn. Repeat.
 
-**Always learning. Always building. Always improving.**
 
-*Thanks for visiting my profile! Let's build something meaningful together. 🚀*
+*Thanks for visiting my profile! *
 
 </div>
