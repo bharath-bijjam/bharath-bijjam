@@ -1,23 +1,107 @@
-<h1 align="center">Hi 👋, I'm Bharath Bijjam</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<!--
+  GitHub Profile README
+  Repository name: bharath-bijjam
+  Replace any detail below if your role, experience, or contact information changes.
+-->
 
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=bharath-bijjam&label=Profile%20views&color=0e75b6&style=flat" alt="bharath-bijjam" /> </p>
+<div align="center">
 
-- 📫 How to reach me **bharathbijjam188@gmail.com**
+# Hi, I'm Bharath Bijjam 👋
 
-- ⚡ Fun fact **I am funny**
+### C++ Backend Developer · Gateway Integrations · Secure Communication
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/bharath-bijjam" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="bharathbijjam" height="30" width="40" /></a>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=bharath-bijjam&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Experience-2.7%20Years-2f6fdb?style=flat" alt="2.7 years of experience" />
+  <img src="https://img.shields.io/badge/Focus-C%2B%2B%20Backend-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++ Backend" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=bharath-bijjam&show_icons=true&locale=en&layout=compact" alt="bharath-bijjam" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=bharath-bijjam&show_icons=true&locale=en" alt="bharath-bijjam" /></p>
+## 👨‍💻 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=bharath-bijjam&" alt="bharath-bijjam" /></p>
+I'm a software developer with **2.7 years of professional experience**. I started my journey in **frontend development** and have since moved into **C++ backend development**.
+
+Today, my work focuses on backend systems, gateway integrations, communication protocols, and secure service communication. I enjoy understanding how systems work behind the scenes and building solutions that are reliable, maintainable, and easy to work with.
+
+- 🔭 **Current focus:** C++ development and backend engineering
+- ⚙️ **Backend & integration areas:** Gateways, HTTP, HTTPS, and WS-Security
+- 🏗️ **Engineering interests:** Backend design, service communication, and software structure
+- 🌱 **Background:** Frontend development and web technologies
+- 📫 **Email:** [bharathbijjam188@gmail.com](mailto:bharathbijjam188@gmail.com)
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/bharath-bijjam/)
+- ⚡ **Fun fact:** I believe good code and a good sense of humour can coexist 😄
+
+---
+
+## 🧩 What I Work With
+
+### Current focus — C++ & Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp" height="48" alt="C++" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Gateway%20Integrations-34495E?style=for-the-badge" alt="Gateway integrations" />
+  <img src="https://img.shields.io/badge/HTTP-1572B6?style=for-the-badge" alt="HTTP" />
+  <img src="https://img.shields.io/badge/HTTPS-2E8B57?style=for-the-badge" alt="HTTPS" />
+  <img src="https://img.shields.io/badge/WS--Security-6C5CE7?style=for-the-badge" alt="WS-Security" />
+  <img src="https://img.shields.io/badge/Backend%20Design-5B6573?style=for-the-badge" alt="Backend design" />
+</p>
+
+### Previous experience — Frontend & Web Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,nodejs,mongodb,sqlite,python" alt="HTML, CSS, JavaScript, Bootstrap, React, Node.js, MongoDB, SQLite, and Python" />
+</p>
+
+I began with frontend and web development, working with technologies such as **HTML, CSS, JavaScript, Bootstrap, and React**, along with exposure to **Node.js, MongoDB, SQLite, and Python**.
+
+---
+
+## 🎯 My Engineering Approach
+
+- **Understand the system:** Learn how components communicate before changing or designing them.
+- **Keep code maintainable:** Prefer clear structure, meaningful names, and focused responsibilities.
+- **Think about reliability:** Pay attention to communication, security, and failure scenarios in backend systems.
+- **Keep learning:** Build on my frontend experience while growing deeper into C++ and backend engineering.
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/bharath-bijjam/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:bharathbijjam188@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Bharath" />
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Overview
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bharath-bijjam&show_icons=true&hide_border=true&rank_icon=github" alt="Bharath's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharath-bijjam&layout=compact&hide_border=true" alt="Most-used languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=bharath-bijjam&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+---
+
+<div align="center">
+
+### Thanks for stopping by! 🚀
+
+*Always learning. Always building. Always improving.*
+
+</div>
